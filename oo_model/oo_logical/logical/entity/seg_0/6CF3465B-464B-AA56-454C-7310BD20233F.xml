@@ -1,0 +1,161 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6CF3465B-464B-AA56-454C-7310BD20233F" name="ROUTE">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 02:53:26 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="route_no" id="B0E45F14-5FE2-1717-0037-7F3DC4736597">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 05:21:18 UTC</createdTime>
+<commentInRDBMS><![CDATA[Route number]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cruise_id" id="7C60204D-9931-77B2-7A0A-E9F18C4154EC">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:11:48 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise ID]]></commentInRDBMS>
+<generatorID>38FD2D68-E5FF-061C-BD5E-8377458DD9F8</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<referedAttribute>24373319-C57B-17F0-3E2B-85EA6AD7F038</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_latitude" id="B416CB5D-F03E-B76E-1CAD-DEC3591F81E2">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:57:26 UTC</createdTime>
+<commentInRDBMS><![CDATA[Latitude of port]]></commentInRDBMS>
+<generatorID>D910DBBF-B92D-B41F-4334-48AF44F3C48A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<referedAttribute>8C81C713-D580-4D80-EC4D-73BF9259068A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_longtitude" id="2588B2C7-4AB1-7040-7239-ECE087509A47">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:57:26 UTC</createdTime>
+<commentInRDBMS><![CDATA[Longtitude of port]]></commentInRDBMS>
+<generatorID>D910DBBF-B92D-B41F-4334-48AF44F3C48A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<referedAttribute>75152E28-4E05-E2D4-BF6E-1F0367443F53</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="date_time" id="19D9E63B-6C0E-D204-C47F-F3EB37C75D09">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:58:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Route depature or arrival date time]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>18</dataTypeSize>
+<ownDataTypeParameters>18,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="country_code" id="4331B330-57E5-28E5-042C-EF548B993338">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:41:38 UTC</createdTime>
+<commentInRDBMS><![CDATA[Country code]]></commentInRDBMS>
+<generatorID>B85A9B58-63A1-B805-C54A-6F9149274845</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<referedAttribute>0B966FF0-7034-04FB-F681-6F766ED66DCF</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dep_or_arr" id="7FA8AF80-3111-8665-E9ED-26918CCC5409">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 04:00:10 UTC</createdTime>
+<commentInRDBMS><![CDATA[Departure or Arrival, D- departure, A- Arrival]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<constraintName>chk_route</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="A" description="Arrival"/>
+<valueDef value="D" description="Departure"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="65236934-C709-419B-28E0-6A04CDC472B9" name="ROUTE PK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:12:45 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B0E45F14-5FE2-1717-0037-7F3DC4736597</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="A4F871D4-3B44-FF0B-64B2-5634E14823D9" name="ROUTE_FK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 05:23:31 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<newElementsIDs>38FD2D68-E5FF-061C-BD5E-8377458DD9F8,D910DBBF-B92D-B41F-4334-48AF44F3C48A,19D9E63B-6C0E-D204-C47F-F3EB37C75D09</newElementsIDs>
+<usedAttributes>
+<attributeRef>7C60204D-9931-77B2-7A0A-E9F18C4154EC</attributeRef>
+<attributeRef>B416CB5D-F03E-B76E-1CAD-DEC3591F81E2</attributeRef>
+<attributeRef>2588B2C7-4AB1-7040-7239-ECE087509A47</attributeRef>
+<attributeRef>19D9E63B-6C0E-D204-C47F-F3EB37C75D09</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

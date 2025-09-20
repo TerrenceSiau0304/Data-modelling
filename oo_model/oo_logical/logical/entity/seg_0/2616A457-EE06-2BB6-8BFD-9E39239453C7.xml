@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2616A457-EE06-2BB6-8BFD-9E39239453C7" name="PORT">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:37:26 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="port_latitude" id="8C81C713-D580-4D80-EC4D-73BF9259068A">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:37:58 UTC</createdTime>
+<commentInRDBMS><![CDATA[Latitude of port]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,7,6</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_longtitude" id="75152E28-4E05-E2D4-BF6E-1F0367443F53">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:38:22 UTC</createdTime>
+<commentInRDBMS><![CDATA[Longtitude of port]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,7,6</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_code" id="7C33D72F-ED1B-5EDC-CC9C-9BE899EB164F">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:38:44 UTC</createdTime>
+<commentInRDBMS><![CDATA[Code of port]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_name" id="50C5224D-610F-8CA3-38F3-4381F07D37E3">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:39:03 UTC</createdTime>
+<commentInRDBMS><![CDATA[Name of port]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8E6DB685-3DAF-7B82-9A0B-0683D8519D90" name="PORT PK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:38:15 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>8C81C713-D580-4D80-EC4D-73BF9259068A</attributeRef>
+<attributeRef>75152E28-4E05-E2D4-BF6E-1F0367443F53</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

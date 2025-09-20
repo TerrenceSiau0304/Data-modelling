@@ -1,0 +1,131 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A4676AB2-9BAF-F2EF-71BC-B9588A261701" name="CRUISE">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>C78091C9-9741-7EC9-79FB-A774774F6C32</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cruise_id" id="2B6C13F4-97F2-1EC6-FA99-9C75B2E8CE25">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise ID]]></commentInRDBMS>
+<generatorID>24373319-C57B-17F0-3E2B-85EA6AD7F038</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_code" id="EE0C5C7A-7BF5-6F32-CA0D-D0CE69E97AFF">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Ship code]]></commentInRDBMS>
+<generatorID>722B5BE3-F73F-D75A-D6DF-F7B9940F03C0</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="98647B85-C3F2-4EC1-6CFA-AA1CD9B2FE5F" referredColumn="8DDBB67D-535A-2453-3700-EB76BA2239E0"/>
+</associations>
+</Column>
+<Column name="cruise_name" id="29A47921-604A-239F-7A71-40C73B3F133C">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise name]]></commentInRDBMS>
+<generatorID>4798EF3E-BA30-E2C4-0859-E9F892315A93</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cruise_desc" id="3DC80F83-B755-438B-9FE4-AF7F62CB6B43">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>D77DD218-F72A-F4F0-C161-10613E0309F5</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cruise_depart_date" id="B15D5639-464E-959B-A031-59BF8B9BF7AE">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise depart date]]></commentInRDBMS>
+<generatorID>31E8B3EF-4BDF-7B00-5744-65A9983446E7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cruise_depart_time" id="51708F8C-F221-C038-1F13-7DCE1ACEEB1A">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise depart time]]></commentInRDBMS>
+<generatorID>D749D45C-129E-F9B6-62CD-099C2A78077D</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cruise_cost_per_pax" id="58828B7B-371F-8247-133B-112D2FD6CE05">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cost per person ]]></commentInRDBMS>
+<generatorID>99CA294B-62C2-D966-4EA8-44A92793939F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A9BB8BC6-1A72-717E-2C39-BC62CC8CE54E" name="CRUISE_PK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>E01CAAC9-E1F3-C0FA-0534-0E5639A57F2C</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2B6C13F4-97F2-1EC6-FA99-9C75B2E8CE25"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="71C5E56F-3B7D-4F72-D85A-CC2CE4F9BA9C" name="ship_cruise_fk">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:13 UTC</createdTime>
+<generatorID>B18C0E09-674A-E0AA-22D5-A2E0A94A9276</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EE0C5C7A-7BF5-6F32-CA0D-D0CE69E97AFF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

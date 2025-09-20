@@ -1,0 +1,188 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9C2321B9-6B95-19C2-E455-2E7E21C886F8" name="ROUTE">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>6CF3465B-464B-AA56-454C-7310BD20233F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="route_no" id="7FF1655B-1BBA-B70D-10B3-E9610452EADD">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Route number]]></commentInRDBMS>
+<generatorID>B0E45F14-5FE2-1717-0037-7F3DC4736597</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cruise_id" id="20A704F8-8BC7-9DF8-31E0-7FB70256689F">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cruise ID]]></commentInRDBMS>
+<generatorID>7C60204D-9931-77B2-7A0A-E9F18C4154EC</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F33222A8-A162-0087-A8C3-431437557465" referredColumn="2B6C13F4-97F2-1EC6-FA99-9C75B2E8CE25"/>
+</associations>
+</Column>
+<Column name="port_latitude" id="0BBA4640-A226-72FB-B7A6-6818C31306F4">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Latitude of port]]></commentInRDBMS>
+<generatorID>B416CB5D-F03E-B76E-1CAD-DEC3591F81E2</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6E14B2E6-D17B-B9B1-888E-28ED5329AD32" referredColumn="3C8B890E-2DB4-8C62-C5F0-32788F7483D4"/>
+</associations>
+</Column>
+<Column name="port_longtitude" id="532A4716-FC50-AB37-E6A7-C95B9C1574EC">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Longtitude of port]]></commentInRDBMS>
+<generatorID>2588B2C7-4AB1-7040-7239-ECE087509A47</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6E14B2E6-D17B-B9B1-888E-28ED5329AD32" referredColumn="899D00B5-0603-205A-67AE-3B201E755835"/>
+</associations>
+</Column>
+<Column name="date_time" id="82D17A04-3FC4-7960-D892-FAE8078525C7">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Route depature or arrival date time]]></commentInRDBMS>
+<generatorID>19D9E63B-6C0E-D204-C47F-F3EB37C75D09</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>18</dataTypeSize>
+<ownDataTypeParameters>18,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="country_code" id="4A235940-C0F2-C504-D72B-094266E948B0">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Country code]]></commentInRDBMS>
+<generatorID>4331B330-57E5-28E5-042C-EF548B993338</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0A86790A-D088-D55D-3E0F-541EC7F620ED" referredColumn="D44EC29B-E7BE-6F0B-7719-4409B446C86C"/>
+</associations>
+</Column>
+<Column name="dep_or_arr" id="A5C97AD2-F9DC-089A-F797-C32C9E16AD96">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Departure or Arrival, D- departure, A- Arrival]]></commentInRDBMS>
+<generatorID>7FA8AF80-3111-8665-E9ED-26918CCC5409</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<constraintName>chk_route</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="A" description="Arrival"/>
+<valueDef value="D" description="Departure"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DB86F5AA-1B02-EB7A-04CB-7D605985DDA1" name="ROUTE_PK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>65236934-C709-419B-28E0-6A04CDC472B9</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7FF1655B-1BBA-B70D-10B3-E9610452EADD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="57DA1BD2-1DEF-BD84-DB0F-7E615C3912AA" name="ROUTE_FK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>A4F871D4-3B44-FF0B-64B2-5634E14823D9</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="20A704F8-8BC7-9DF8-31E0-7FB70256689F"/>
+<colUsage columnID="0BBA4640-A226-72FB-B7A6-6818C31306F4"/>
+<colUsage columnID="532A4716-FC50-AB37-E6A7-C95B9C1574EC"/>
+<colUsage columnID="82D17A04-3FC4-7960-D892-FAE8078525C7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="21305D1D-605E-D369-2BAE-C10C2D42E89A" name="country_route_fk">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:13 UTC</createdTime>
+<generatorID>B85A9B58-63A1-B805-C54A-6F9149274845</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4A235940-C0F2-C504-D72B-094266E948B0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="63C92658-75D6-3501-554B-F5C7B800E60B" name="cruise_route_fk">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:13 UTC</createdTime>
+<generatorID>38FD2D68-E5FF-061C-BD5E-8377458DD9F8</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="20A704F8-8BC7-9DF8-31E0-7FB70256689F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C7B22ED0-F7C7-6B27-7CDA-FD1BC286EB17" name="port_route_fk">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:13 UTC</createdTime>
+<generatorID>D910DBBF-B92D-B41F-4334-48AF44F3C48A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0BBA4640-A226-72FB-B7A6-6818C31306F4"/>
+<colUsage columnID="532A4716-FC50-AB37-E6A7-C95B9C1574EC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

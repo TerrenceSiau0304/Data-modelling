@@ -1,0 +1,81 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1BF79FE9-5B57-9E33-DC44-B5E385861AFA" name="PORT">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>2616A457-EE06-2BB6-8BFD-9E39239453C7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="port_latitude" id="3C8B890E-2DB4-8C62-C5F0-32788F7483D4">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Latitude of port]]></commentInRDBMS>
+<generatorID>8C81C713-D580-4D80-EC4D-73BF9259068A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,7,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_longtitude" id="899D00B5-0603-205A-67AE-3B201E755835">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Longtitude of port]]></commentInRDBMS>
+<generatorID>75152E28-4E05-E2D4-BF6E-1F0367443F53</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,7,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_code" id="6916D5D4-A0F5-470A-3202-DDFCAF9B6E56">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Code of port]]></commentInRDBMS>
+<generatorID>7C33D72F-ED1B-5EDC-CC9C-9BE899EB164F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_name" id="651321A0-CE3E-2A1B-34BC-558DC8EEA6AB">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Name of port]]></commentInRDBMS>
+<generatorID>50C5224D-610F-8CA3-38F3-4381F07D37E3</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E1B53B2E-4EAF-16F3-9F9C-4AA975986689" name="PORT_PK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>8E6DB685-3DAF-7B82-9A0B-0683D8519D90</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3C8B890E-2DB4-8C62-C5F0-32788F7483D4"/>
+<colUsage columnID="899D00B5-0603-205A-67AE-3B201E755835"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

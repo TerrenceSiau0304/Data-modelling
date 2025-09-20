@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="215AE326-78B2-B117-991E-5D346C043DEB" name="ADDRESS">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-25 15:23:16 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="add_id" id="280F814B-A618-798C-4F69-A3A5D8868A8D">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:35:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address ID]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="add_street" id="3EDBB51C-E1F2-F0B9-C491-68AB09DAED8B">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-25 15:23:27 UTC</createdTime>
+<commentInRDBMS><![CDATA[Street of address]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="add_town" id="D37E3A5D-5F6E-F73D-E507-EE9BC32876C6">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-25 15:23:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[Town of the address]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="add_postcode" id="5BD20A7C-1662-7315-F850-50884B1419D4">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-25 15:30:28 UTC</createdTime>
+<commentInRDBMS><![CDATA[Postcode of the address]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="add_country" id="F8634068-EFCC-77A0-859A-490226DB4D6B">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-25 15:31:47 UTC</createdTime>
+<commentInRDBMS><![CDATA[Country of the address]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="311B6225-9EE9-E677-76B2-484A1D48988C" name="ADDRESS PK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-25 15:23:46 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>280F814B-A618-798C-4F69-A3A5D8868A8D</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="23FA193E-B387-4D58-2ADE-7AF023A33519" name="ADDRESS NK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:36:59 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<newElementsIDs>3EDBB51C-E1F2-F0B9-C491-68AB09DAED8B,D37E3A5D-5F6E-F73D-E507-EE9BC32876C6,5BD20A7C-1662-7315-F850-50884B1419D4,F8634068-EFCC-77A0-859A-490226DB4D6B</newElementsIDs>
+<usedAttributes>
+<attributeRef>3EDBB51C-E1F2-F0B9-C491-68AB09DAED8B</attributeRef>
+<attributeRef>D37E3A5D-5F6E-F73D-E507-EE9BC32876C6</attributeRef>
+<attributeRef>5BD20A7C-1662-7315-F850-50884B1419D4</attributeRef>
+<attributeRef>F8634068-EFCC-77A0-859A-490226DB4D6B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

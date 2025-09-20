@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BD167198-232E-6D39-F6A4-21470DC2F92D" containerWithKeyObject="07717861-C77E-1FBA-A851-4BCFD1105E5F" localFKIndex="5B206AA9-8D33-D68C-77CA-ADC2DDB141CF" name="add_pass_fk">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:13 UTC</createdTime>
+<generatorID>691742E8-0733-3956-ECC4-75EBED956FD7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<referredTableLongName>ADDRESS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AC6F6252-5172-E801-BF61-F61607403E6B</referredTableID>
+<keyObject>3BADF0BF-7F9D-F002-D24C-049962D19458</keyObject>
+<referredKeyID>3BADF0BF-7F9D-F002-D24C-049962D19458</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>add_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

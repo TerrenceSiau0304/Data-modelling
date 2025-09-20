@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F33222A8-A162-0087-A8C3-431437557465" containerWithKeyObject="9C2321B9-6B95-19C2-E455-2E7E21C886F8" localFKIndex="63C92658-75D6-3501-554B-F5C7B800E60B" name="cruise_route_fk">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:13 UTC</createdTime>
+<generatorID>38FD2D68-E5FF-061C-BD5E-8377458DD9F8</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<referredTableLongName>CRUISE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4676AB2-9BAF-F2EF-71BC-B9588A261701</referredTableID>
+<keyObject>A9BB8BC6-1A72-717E-2C39-BC62CC8CE54E</keyObject>
+<referredKeyID>A9BB8BC6-1A72-717E-2C39-BC62CC8CE54E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cruise_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

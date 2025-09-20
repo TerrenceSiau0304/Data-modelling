@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="minor_guardian_fk" directorySegmentName="seg_0" id="A0A7C6B1-66C7-1057-B39A-A9655430F715">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 02:47:34 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<targetPk>6826AB96-D7D6-E75C-FC8E-2AB20D7510D5</targetPk>
+<identifying>false</identifying>
+<nameOnSource>accompanies</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C4A6CAE4-6C56-41D8-503E-203AF749C004</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>C4A6CAE4-6C56-41D8-503E-203AF749C004</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

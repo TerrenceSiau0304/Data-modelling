@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="country_route_fk" directorySegmentName="seg_0" id="B85A9B58-63A1-B805-C54A-6F9149274845">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-26 03:41:38 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="A9BA4CB5-CBC5-19D5-9C21-07CEE7089D96" value="true"/>
+</engineerTo>
+<sourcePk>C453A8CC-3710-252B-38D7-088CEA04418B</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>refers</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>6A431695-3E64-C3A0-28A5-69BDB0CA47AE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>6CF3465B-464B-AA56-454C-7310BD20233F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

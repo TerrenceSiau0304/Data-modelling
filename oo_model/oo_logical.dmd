@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="oo_logical" id="16F0A558-F1D0-D7F4-FBB7-C48153828C59" version="3.5">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-25 05:20:16 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>16F0A558-F1D0-D7F4-FBB7-C48153828C59</designId>
+</OSDM_Design>

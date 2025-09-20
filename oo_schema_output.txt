@@ -1,0 +1,767 @@
+SQL> 
+SQL> /*
+SQL>Assignment 1
+SQL>oo_schema.sql
+SQL>
+SQL>student id: 34216375
+SQL>student name: Terrence Siau Ming Loong
+SQL>last modified date: 30/4/2025
+SQL>*/
+SQL> 
+SQL> 
+SQL> DROP TABLE ADDRESS CASCADE CONSTRAINTS 
+  2  ;
+
+Table ADDRESS dropped.
+
+SQL> 
+SQL> DROP TABLE CABIN CASCADE CONSTRAINTS 
+  2  ;
+
+Table CABIN dropped.
+
+SQL> 
+SQL> DROP TABLE COUNTRY CASCADE CONSTRAINTS 
+  2  ;
+
+Table COUNTRY dropped.
+
+SQL> 
+SQL> DROP TABLE CRUISE CASCADE CONSTRAINTS 
+  2  ;
+
+Table CRUISE dropped.
+
+SQL> 
+SQL> DROP TABLE MANIFEST CASCADE CONSTRAINTS 
+  2  ;
+
+Table MANIFEST dropped.
+
+SQL> 
+SQL> DROP TABLE OPERATOR CASCADE CONSTRAINTS 
+  2  ;
+
+Table OPERATOR dropped.
+
+SQL> 
+SQL> DROP TABLE PASSENGER CASCADE CONSTRAINTS 
+  2  ;
+
+Table PASSENGER dropped.
+
+SQL> 
+SQL> DROP TABLE PORT CASCADE CONSTRAINTS 
+  2  ;
+
+Table PORT dropped.
+
+SQL> 
+SQL> DROP TABLE ROUTE CASCADE CONSTRAINTS 
+  2  ;
+
+Table ROUTE dropped.
+
+SQL> 
+SQL> DROP TABLE SHIP CASCADE CONSTRAINTS 
+  2  ;
+
+Table SHIP dropped.
+
+SQL> 
+SQL> -- predefined type, no DDL - MDSYS.SDO_GEOMETRY
+SQL> 
+SQL> -- predefined type, no DDL - XMLTYPE
+SQL> 
+SQL> CREATE TABLE ADDRESS 
+  2      ( 
+  3       add_id       NUMBER (7)  NOT NULL , 
+  4       add_street   VARCHAR2 (50)  NOT NULL , 
+  5       add_town     VARCHAR2 (50)  NOT NULL , 
+  6       add_postcode VARCHAR2 (50)  NOT NULL , 
+  7       add_country  VARCHAR2 (50)  NOT NULL 
+  8      ) 
+  9  ;
+
+Table ADDRESS created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ADDRESS.add_id IS 'Address ID' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ADDRESS.add_street IS 'Street of address' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ADDRESS.add_town IS 'Town of the address' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ADDRESS.add_postcode IS 'Postcode of the address' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ADDRESS.add_country IS 'Country of the address' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE ADDRESS 
+  2      ADD CONSTRAINT ADDRESS_PK PRIMARY KEY ( add_id ) ;
+
+Table ADDRESS altered.
+
+SQL> 
+SQL> ALTER TABLE ADDRESS 
+  2      ADD CONSTRAINT ADDRESS_NK UNIQUE ( add_street , add_town , add_postcode , add_country ) ;
+
+Table ADDRESS altered.
+
+SQL> 
+SQL> CREATE TABLE CABIN 
+  2      ( 
+  3       ship_code   NUMBER (7)  NOT NULL , 
+  4       cabin_no    NUMBER (7)  NOT NULL , 
+  5       cabin_cap   NUMBER (3)  NOT NULL , 
+  6       cabin_class CHAR (1)  NOT NULL 
+  7      ) 
+  8  ;
+
+Table CABIN created.
+
+SQL> 
+SQL> ALTER TABLE CABIN 
+  2      ADD CONSTRAINT chk_cabin_class 
+  3      CHECK (cabin_class IN ('B', 'I', 'O', 'S')) 
+  4  ;
+
+Table CABIN altered.
+
+SQL> 
+SQL> COMMENT ON COLUMN CABIN.ship_code IS 'Ship code' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN CABIN.cabin_no IS 'Cabin Number' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN CABIN.cabin_cap IS 'Cabin sleeping capacity' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN CABIN.cabin_class IS 'Cabin ''s class, I - Interior, O - Ocean View, B - Balcony, S - Suite' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE CABIN 
+  2      ADD CONSTRAINT CABIN_PK PRIMARY KEY ( ship_code, cabin_no ) ;
+
+Table CABIN altered.
+
+SQL> 
+SQL> CREATE TABLE COUNTRY 
+  2      ( 
+  3       country_code NUMBER (7)  NOT NULL , 
+  4       country_name VARCHAR2 (50)  NOT NULL 
+  5      ) 
+  6  ;
+
+Table COUNTRY created.
+
+SQL> 
+SQL> COMMENT ON COLUMN COUNTRY.country_code IS 'Country code' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN COUNTRY.country_name IS 'Name of country' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE COUNTRY 
+  2      ADD CONSTRAINT COUNTRY_PK PRIMARY KEY ( country_code ) ;
+
+Table COUNTRY altered.
+
+SQL> 
+SQL> CREATE TABLE CRUISE 
+  2      ( 
+  3       cruise_id           NUMBER (7)  NOT NULL , 
+  4       ship_code           NUMBER (7)  NOT NULL , 
+  5       cruise_name         VARCHAR2 (50)  NOT NULL , 
+  6       cruise_desc         VARCHAR2 (50)  NOT NULL , 
+  7       cruise_depart_date  DATE  NOT NULL , 
+  8       cruise_depart_time  CHAR (5)  NOT NULL , 
+  9       cruise_cost_per_pax NUMBER (7,2)  NOT NULL 
+ 10      ) 
+ 11  ;
+
+Table CRUISE created.
+
+SQL> 
+SQL> COMMENT ON COLUMN CRUISE.cruise_id IS 'Cruise ID' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN CRUISE.ship_code IS 'Ship code' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN CRUISE.cruise_name IS 'Cruise name' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN CRUISE.cruise_depart_date IS 'Cruise depart date' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN CRUISE.cruise_depart_time IS 'Cruise depart time' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN CRUISE.cruise_cost_per_pax IS 'Cost per person ' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE CRUISE 
+  2      ADD CONSTRAINT CRUISE_PK PRIMARY KEY ( cruise_id ) ;
+
+Table CRUISE altered.
+
+SQL> 
+SQL> CREATE TABLE MANIFEST 
+  2      ( 
+  3       pass_id         NUMBER (7)  NOT NULL , 
+  4       cruise_id       NUMBER (7)  NOT NULL , 
+  5       mani_board_date DATE  NOT NULL , 
+  6       mani_board_time CHAR (5)  NOT NULL , 
+  7       ship_code       NUMBER (7)  NOT NULL , 
+  8       cabin_no        NUMBER (7)  NOT NULL 
+  9      ) 
+ 10  ;
+
+Table MANIFEST created.
+
+SQL> 
+SQL> COMMENT ON COLUMN MANIFEST.pass_id IS 'Passenger ID' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN MANIFEST.cruise_id IS 'Cruise ID' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN MANIFEST.mani_board_date IS 'Passengerfirst boarding date' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN MANIFEST.mani_board_time IS 'Passenger first boarding time' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN MANIFEST.ship_code IS 'Ship code' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN MANIFEST.cabin_no IS 'Cabin Number' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE MANIFEST 
+  2      ADD CONSTRAINT MANIFEST_PK PRIMARY KEY ( pass_id, cruise_id ) ;
+
+Table MANIFEST altered.
+
+SQL> 
+SQL> CREATE TABLE OPERATOR 
+  2      ( 
+  3       op_id       NUMBER (7)  NOT NULL , 
+  4       op_name     VARCHAR2 (50)  NOT NULL , 
+  5       op_ceo_name VARCHAR2 (50)  NOT NULL 
+  6      ) 
+  7  ;
+
+Table OPERATOR created.
+
+SQL> 
+SQL> COMMENT ON COLUMN OPERATOR.op_id IS 'Operator code' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN OPERATOR.op_name IS 'Operator company name' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN OPERATOR.op_ceo_name IS 'Operator company Chief Executive Officer''s name' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE OPERATOR 
+  2      ADD CONSTRAINT OPERATOR_PK PRIMARY KEY ( op_id ) ;
+
+Table OPERATOR altered.
+
+SQL> 
+SQL> CREATE TABLE PASSENGER 
+  2      ( 
+  3       pass_id         NUMBER (7)  NOT NULL , 
+  4       pass_first_name VARCHAR2 (50)  NOT NULL , 
+  5       pass_last_name  VARCHAR2 (50)  NOT NULL , 
+  6       pass_gender     CHAR (1)  NOT NULL , 
+  7       pass_dob        DATE  NOT NULL , 
+  8       pass_contact_no CHAR (10) , 
+  9       pass_id1        NUMBER (7)  NOT NULL , 
+ 10       add_id          NUMBER (7)  NOT NULL 
+ 11      ) 
+ 12  ;
+
+Table PASSENGER created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PASSENGER.pass_id IS 'Passenger ID' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PASSENGER.pass_first_name IS 'Passenger first name' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PASSENGER.pass_last_name IS 'Passenger last name' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PASSENGER.pass_gender IS 'Passenger gender, M - Male, F - Female' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PASSENGER.pass_dob IS 'Passenger date of birth' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PASSENGER.pass_contact_no IS 'Passenger contact number' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PASSENGER.pass_id1 IS 'Passenger ID' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PASSENGER.add_id IS 'Address ID' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE PASSENGER 
+  2      ADD CONSTRAINT PASSENGER_PK PRIMARY KEY ( pass_id ) ;
+
+Table PASSENGER altered.
+
+SQL> 
+SQL> CREATE TABLE PORT 
+  2      ( 
+  3       port_latitude   NUMBER (7,6)  NOT NULL , 
+  4       port_longtitude NUMBER (7,6)  NOT NULL , 
+  5       port_code       NUMBER (7)  NOT NULL , 
+  6       port_name       VARCHAR2 (50)  NOT NULL 
+  7      ) 
+  8  ;
+
+Table PORT created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PORT.port_latitude IS 'Latitude of port' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PORT.port_longtitude IS 'Longtitude of port' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PORT.port_code IS 'Code of port' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN PORT.port_name IS 'Name of port' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE PORT 
+  2      ADD CONSTRAINT PORT_PK PRIMARY KEY ( port_latitude, port_longtitude ) ;
+
+Table PORT altered.
+
+SQL> 
+SQL> CREATE TABLE ROUTE 
+  2      ( 
+  3       route_no        NUMBER (7)  NOT NULL , 
+  4       cruise_id       NUMBER (7)  NOT NULL , 
+  5       port_latitude   NUMBER (7,6)  NOT NULL , 
+  6       port_longtitude NUMBER (7,6)  NOT NULL , 
+  7       date_time       CHAR (18)  NOT NULL , 
+  8       country_code    NUMBER (7)  NOT NULL , 
+  9       dep_or_arr      CHAR (1)  NOT NULL 
+ 10      ) 
+ 11  ;
+
+Table ROUTE created.
+
+SQL> 
+SQL> ALTER TABLE ROUTE 
+  2      ADD CONSTRAINT chk_route 
+  3      CHECK (dep_or_arr IN ('A', 'D')) 
+  4  ;
+
+Table ROUTE altered.
+
+SQL> 
+SQL> COMMENT ON COLUMN ROUTE.route_no IS 'Route number' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ROUTE.cruise_id IS 'Cruise ID' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ROUTE.port_latitude IS 'Latitude of port' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ROUTE.port_longtitude IS 'Longtitude of port' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ROUTE.date_time IS 'Route depature or arrival date time' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ROUTE.country_code IS 'Country code' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN ROUTE.dep_or_arr IS 'Departure or Arrival, D- departure, A- Arrival' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE ROUTE 
+  2      ADD CONSTRAINT ROUTE_PK PRIMARY KEY ( route_no ) ;
+
+Table ROUTE altered.
+
+SQL> 
+SQL> ALTER TABLE ROUTE 
+  2      ADD CONSTRAINT ROUTE_FK UNIQUE ( cruise_id , port_latitude , port_longtitude , date_time ) ;
+
+Table ROUTE altered.
+
+SQL> 
+SQL> CREATE TABLE SHIP 
+  2      ( 
+  3       ship_code        NUMBER (7)  NOT NULL , 
+  4       ship_name        VARCHAR2 (50)  NOT NULL , 
+  5       ship_com_date    DATE  NOT NULL , 
+  6       ship_tonnage     NUMBER (7,2)  NOT NULL , 
+  7       ship_max_cap     NUMBER (7)  NOT NULL , 
+  8       ship_reg_country VARCHAR2 (50)  NOT NULL , 
+  9       op_id            NUMBER (7)  NOT NULL 
+ 10      ) 
+ 11  ;
+
+Table SHIP created.
+
+SQL> 
+SQL> COMMENT ON COLUMN SHIP.ship_code IS 'Ship code' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN SHIP.ship_name IS 'Ship name' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN SHIP.ship_com_date IS 'Ship commissioned date' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN SHIP.ship_tonnage IS 'Ship tonnage' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN SHIP.ship_max_cap IS 'Ship maximum capacity' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN SHIP.ship_reg_country IS 'Ship registered country' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN SHIP.op_id IS 'Operator code' 
+  2  ;
+
+Comment created.
+
+SQL> 
+SQL> ALTER TABLE SHIP 
+  2      ADD CONSTRAINT SHIP_PK PRIMARY KEY ( ship_code ) ;
+
+Table SHIP altered.
+
+SQL> 
+SQL> ALTER TABLE PASSENGER 
+  2      ADD CONSTRAINT add_pass_fk FOREIGN KEY 
+  3      ( 
+  4       add_id
+  5      ) 
+  6      REFERENCES ADDRESS 
+  7      ( 
+  8       add_id
+  9      ) 
+ 10  ;
+
+Table PASSENGER altered.
+
+SQL> 
+SQL> ALTER TABLE MANIFEST 
+  2      ADD CONSTRAINT cabin_manifest_fk FOREIGN KEY 
+  3      ( 
+  4       ship_code,
+  5       cabin_no
+  6      ) 
+  7      REFERENCES CABIN 
+  8      ( 
+  9       ship_code,
+ 10       cabin_no
+ 11      ) 
+ 12  ;
+
+Table MANIFEST altered.
+
+SQL> 
+SQL> ALTER TABLE ROUTE 
+  2      ADD CONSTRAINT country_route_fk FOREIGN KEY 
+  3      ( 
+  4       country_code
+  5      ) 
+  6      REFERENCES COUNTRY 
+  7      ( 
+  8       country_code
+  9      ) 
+ 10  ;
+
+Table ROUTE altered.
+
+SQL> 
+SQL> ALTER TABLE MANIFEST 
+  2      ADD CONSTRAINT cruise_manifest_fk FOREIGN KEY 
+  3      ( 
+  4       cruise_id
+  5      ) 
+  6      REFERENCES CRUISE 
+  7      ( 
+  8       cruise_id
+  9      ) 
+ 10  ;
+
+Table MANIFEST altered.
+
+SQL> 
+SQL> ALTER TABLE ROUTE 
+  2      ADD CONSTRAINT cruise_route_fk FOREIGN KEY 
+  3      ( 
+  4       cruise_id
+  5      ) 
+  6      REFERENCES CRUISE 
+  7      ( 
+  8       cruise_id
+  9      ) 
+ 10  ;
+
+Table ROUTE altered.
+
+SQL> 
+SQL> ALTER TABLE PASSENGER 
+  2      ADD CONSTRAINT minor_guardian_fk FOREIGN KEY 
+  3      ( 
+  4       pass_id1
+  5      ) 
+  6      REFERENCES PASSENGER 
+  7      ( 
+  8       pass_id
+  9      ) 
+ 10  ;
+
+Table PASSENGER altered.
+
+SQL> 
+SQL> ALTER TABLE SHIP 
+  2      ADD CONSTRAINT op_ship_fk FOREIGN KEY 
+  3      ( 
+  4       op_id
+  5      ) 
+  6      REFERENCES OPERATOR 
+  7      ( 
+  8       op_id
+  9      ) 
+ 10  ;
+
+Table SHIP altered.
+
+SQL> 
+SQL> ALTER TABLE MANIFEST 
+  2      ADD CONSTRAINT pass_manifest_fk FOREIGN KEY 
+  3      ( 
+  4       pass_id
+  5      ) 
+  6      REFERENCES PASSENGER 
+  7      ( 
+  8       pass_id
+  9      ) 
+ 10  ;
+
+Table MANIFEST altered.
+
+SQL> 
+SQL> ALTER TABLE ROUTE 
+  2      ADD CONSTRAINT port_route_fk FOREIGN KEY 
+  3      ( 
+  4       port_latitude,
+  5       port_longtitude
+  6      ) 
+  7      REFERENCES PORT 
+  8      ( 
+  9       port_latitude,
+ 10       port_longtitude
+ 11      ) 
+ 12  ;
+
+Table ROUTE altered.
+
+SQL> 
+SQL> ALTER TABLE CABIN 
+  2      ADD CONSTRAINT ship_cabin_fk FOREIGN KEY 
+  3      ( 
+  4       ship_code
+  5      ) 
+  6      REFERENCES SHIP 
+  7      ( 
+  8       ship_code
+  9      ) 
+ 10  ;
+
+Table CABIN altered.
+
+SQL> 
+SQL> ALTER TABLE CRUISE 
+  2      ADD CONSTRAINT ship_cruise_fk FOREIGN KEY 
+  3      ( 
+  4       ship_code
+  5      ) 
+  6      REFERENCES SHIP 
+  7      ( 
+  8       ship_code
+  9      ) 
+ 10  ;
+
+Table CRUISE altered.
+
+SQL> 
+SQL> SPOOL OFF

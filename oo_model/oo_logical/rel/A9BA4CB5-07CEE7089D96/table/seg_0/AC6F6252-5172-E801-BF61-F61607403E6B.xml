@@ -1,0 +1,105 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AC6F6252-5172-E801-BF61-F61607403E6B" name="ADDRESS">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>215AE326-78B2-B117-991E-5D346C043DEB</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="add_id" id="5B385607-DC13-0EAB-79E5-65F3F2DA30EB">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Address ID]]></commentInRDBMS>
+<generatorID>280F814B-A618-798C-4F69-A3A5D8868A8D</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="add_street" id="4B4179DF-F6AF-E2FD-5C3A-FE9988112416">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Street of address]]></commentInRDBMS>
+<generatorID>3EDBB51C-E1F2-F0B9-C491-68AB09DAED8B</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="add_town" id="B7E9F639-4A2E-2E3C-2C10-A74C6D65ACC2">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Town of the address]]></commentInRDBMS>
+<generatorID>D37E3A5D-5F6E-F73D-E507-EE9BC32876C6</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="add_postcode" id="7920D65F-D2E9-57F2-3ED5-6B8A2C4842C5">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Postcode of the address]]></commentInRDBMS>
+<generatorID>5BD20A7C-1662-7315-F850-50884B1419D4</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="add_country" id="F2D7856D-5FE6-264F-0C5B-BDDE233CF008">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Country of the address]]></commentInRDBMS>
+<generatorID>F8634068-EFCC-77A0-859A-490226DB4D6B</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3BADF0BF-7F9D-F002-D24C-049962D19458" name="ADDRESS_PK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>311B6225-9EE9-E677-76B2-484A1D48988C</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5B385607-DC13-0EAB-79E5-65F3F2DA30EB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="16C09351-6067-E2D5-706B-8A4AC0BBC3A6" name="ADDRESS_NK">
+<createdBy>terre</createdBy>
+<createdTime>2025-04-30 01:44:12 UTC</createdTime>
+<generatorID>23FA193E-B387-4D58-2ADE-7AF023A33519</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4B4179DF-F6AF-E2FD-5C3A-FE9988112416"/>
+<colUsage columnID="B7E9F639-4A2E-2E3C-2C10-A74C6D65ACC2"/>
+<colUsage columnID="7920D65F-D2E9-57F2-3ED5-6B8A2C4842C5"/>
+<colUsage columnID="F2D7856D-5FE6-264F-0C5B-BDDE233CF008"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
